@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/surface_white">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:paddingBottom="120dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/stitch_screen_padding_h">
+
+            <include layout="@layout/include_stitch_top_bar" />
+
+            <TextView
+                style="@style/StitchFieldLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/field_goal_name" />
+
+            <EditText
+                android:id="@+id/input_goal_name"
+                style="@style/StitchInputEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:hint="@string/field_goal_name"
+                android:inputType="textCapSentences"
+                android:importantForAutofill="no" />
+
+            <TextView
+                style="@style/StitchFieldLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="@string/field_goal_target" />
+
+            <EditText
+                android:id="@+id/input_goal_target"
+                style="@style/StitchInputEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:hint="0.00"
+                android:inputType="numberDecimal"
+                android:importantForAutofill="no" />
+
+            <TextView
+                style="@style/StitchFieldLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="@string/field_goal_current" />
+
+            <EditText
+                android:id="@+id/input_goal_current"
+                style="@style/StitchInputEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:hint="0"
+                android:inputType="numberDecimal"
+                android:text="0"
+                android:importantForAutofill="no" />
+
+            <TextView
+                style="@style/StitchFieldLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="@string/field_goal_account" />
+
+            <Spinner
+                android:id="@+id/spinner_goal_account"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_stitch_input"
+                android:minHeight="48dp"
+                android:paddingHorizontal="12dp" />
+
+            <TextView
+                style="@style/StitchFieldLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="@string/field_goal_start_date" />
+
+            <EditText
+                android:id="@+id/input_goal_start_date"
+                style="@style/StitchInputEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:focusable="false"
+                android:clickable="true"
+                android:importantForAutofill="no" />
+
+            <TextView
+                style="@style/StitchFieldLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="@string/field_goal_end_date" />
+
+            <EditText
+                android:id="@+id/input_goal_end_date"
+                style="@style/StitchInputEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:focusable="false"
+                android:clickable="true"
+                android:importantForAutofill="no" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_create_goal"
+        style="@style/StitchPrimaryButton"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/stitch_bottom_btn_height"
+        android:layout_gravity="bottom"
+        android:layout_marginHorizontal="@dimen/stitch_screen_padding_h"
+        android:layout_marginBottom="24dp"
+        android:text="@string/goals_create_button" />
+
+    <com.google.android.material.progressindicator.CircularProgressIndicator
+        android:id="@+id/goal_form_loading"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:indeterminate="true"
+        android:visibility="gone" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

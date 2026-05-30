@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:paddingHorizontal="@dimen/stitch_screen_padding_h_sm"
+    android:paddingTop="12dp"
+    android:paddingBottom="8dp">
+
+    <ImageButton
+        android:id="@+id/btn_nav"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_stitch_header_btn"
+        android:contentDescription="@string/action_back"
+        android:padding="12dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/ic_arrow_back" />
+
+    <TextView
+        android:id="@+id/text_toolbar_title"
+        style="@style/StitchToolbarTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:visibility="gone" />
+
+    <ImageButton
+        android:id="@+id/btn_nav_end"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_stitch_header_btn"
+        android:contentDescription="@null"
+        android:padding="12dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/ic_more_horiz"
+        android:visibility="gone" />
+</LinearLayout>

@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:name=".CoraCoraApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.CoraCoraAndroid"
+        android:usesCleartextTraffic="true"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".auth.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.CoraCoraAndroid">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".auth.LoginActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CoraCoraAndroid" />
+
+        <activity
+            android:name=".auth.RegisterActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CoraCoraAndroid" />
+
+        <activity
+            android:name=".ui.home.HomeActivity"
+            android:exported="false"
+            android:launchMode="singleTop"
+            android:theme="@style/Theme.CoraCoraAndroid.Home" />
+
+        <activity
+            android:name=".ui.product.ProductTypeSelectionActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CoraCoraAndroid.Home" />
+
+        <activity
+            android:name=".ui.product.SavingsAccountFormActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CoraCoraAndroid.Home" />
+
+        <activity
+            android:name=".ui.product.CreditCardFormActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CoraCoraAndroid.Home" />
+
+        <activity
+            android:name=".ui.product.DebitCardFormActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CoraCoraAndroid.Home" />
+
+        <activity
+            android:name=".ui.product.ConfirmProductActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CoraCoraAndroid.Home" />
+
+        <activity
+            android:name=".ui.movement.CreateMovementActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CoraCoraAndroid.Home" />
+
+        <activity
+            android:name=".ui.calendar.CalendarActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CoraCoraAndroid.Home" />
+
+        <activity
+            android:name=".ui.goals.GoalsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CoraCoraAndroid.Home" />
+
+        <activity
+            android:name=".ui.goals.CreateGoalActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CoraCoraAndroid.Home" />
+
+        <activity
+            android:name=".ui.goals.ContributeGoalActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CoraCoraAndroid.Home" />
+
+        <activity
+            android:name=".ui.wallet.WalletActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CoraCoraAndroid.Home" />
+
+        <activity
+            android:name=".ui.wallet.ProductDetailActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CoraCoraAndroid.Home" />
+
+        <activity
+            android:name=".ui.wallet.PayCardActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CoraCoraAndroid.Home" />
+
+    </application>
+
+</manifest>

@@ -1,0 +1,219 @@
+<resources>
+    <string name="app_name">Cora en Cora</string>
+    <string name="title_home">Inicio</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_notifications">Notificaciones</string>
+
+    <!-- Home -->
+    <string name="home_greeting_morning">Buenos días,</string>
+    <string name="home_greeting_afternoon">Buenas tardes,</string>
+    <string name="home_greeting_evening">Buenas noches,</string>
+    <string name="home_total_balance">Saldo total</string>
+    <string name="home_trend_positive">+2.4%% esta semana</string>
+    <string name="home_smart_insight_title">Insight inteligente</string>
+    <string name="home_smart_insight_body">Has ahorrado $120 en café este mes. Si sigues así, alcanzarás tu meta de viaje 2 semanas antes.</string>
+    <string name="home_rewards_title">Mis productos</string>
+    <string name="home_empty_products">Aún no tienes productos financieros</string>
+    <string name="home_empty_scheduled">No hay pagos programados</string>
+    <string name="home_empty_activity">Sin actividad reciente</string>
+    <string name="home_no_goal">Sin metas</string>
+    <string name="home_create_goal">Crear meta</string>
+    <string name="home_no_card">Sin tarjetas activas</string>
+    <string name="home_load_error">No se pudieron cargar los datos</string>
+    <string name="home_retry">Reintentar</string>
+    <string name="home_view_details">Ver detalles</string>
+
+    <!-- Wallet / Products -->
+    <string name="wallet_title">Mis productos</string>
+    <string name="wallet_balance_account">Saldo disponible</string>
+    <string name="wallet_balance_card">Saldo de tarjeta</string>
+    <string name="wallet_balance_credit">Monto del préstamo</string>
+    <string name="wallet_cutoff_date">Fecha de corte</string>
+    <string name="wallet_payment_date">Fecha de pago</string>
+    <string name="wallet_credit_limit">Límite de crédito</string>
+    <string name="wallet_interest_rate">Tasa de interés</string>
+    <string name="wallet_term_months">Plazo</string>
+    <string name="wallet_start_date">Fecha de inicio</string>
+    <string name="wallet_loan_amount">Monto prestado</string>
+    <string name="wallet_account_type">Tipo de cuenta</string>
+    <string name="wallet_scheduled_total">Montos programados</string>
+    <string name="wallet_goals_allocated">Asignado a metas</string>
+    <string name="wallet_description">Descripción</string>
+    <string name="wallet_movements_title">Movimientos registrados</string>
+    <string name="wallet_empty_movements">Sin movimientos en este producto</string>
+    <string name="wallet_movements_load_error">No se pudieron cargar los movimientos</string>
+    <string name="pay_card_title">Pagar tarjeta</string>
+    <string name="pay_card_action">Pagar saldo</string>
+    <string name="pay_card_balance_due">Saldo pendiente: %1$s</string>
+    <string name="pay_card_source_account">Cuenta de origen</string>
+    <string name="pay_card_amount">Monto a pagar</string>
+    <string name="pay_card_amount_hint">0.00</string>
+    <string name="pay_card_pay_full">Pagar saldo total</string>
+    <string name="pay_card_confirm">Confirmar pago</string>
+    <string name="pay_card_success">Pago registrado correctamente</string>
+    <string name="pay_card_no_balance">La tarjeta no tiene saldo pendiente</string>
+    <string name="pay_card_no_accounts">Necesitás al menos una cuenta para pagar</string>
+    <string name="home_top_goal">Meta principal</string>
+    <string name="home_goal_progress_format">%1$d%%</string>
+    <string name="home_card_balance">Saldo tarjeta</string>
+    <string name="home_due_soon">Próximo vencimiento</string>
+    <string name="home_due_date">Vence 24 oct</string>
+    <string name="home_scheduled_payments">Pagos programados</string>
+    <string name="home_calendar">Calendario</string>
+    <string name="home_daily_activity">Actividad del día</string>
+    <string name="home_view_all">Ver todo</string>
+    <string name="home_nav_log">Registrar</string>
+    <string name="home_coming_soon">Próximamente</string>
+
+    <!-- Goals -->
+    <string name="goals_title">Metas de ahorro</string>
+    <string name="goals_section">Metas de crecimiento</string>
+    <string name="goals_new">Nueva meta</string>
+    <string name="goals_empty">Creá tu primera meta de ahorro</string>
+    <string name="goals_empty_cta">Crear meta</string>
+    <string name="goals_on_track">En camino</string>
+    <string name="goals_pending">Pendiente</string>
+    <string name="goals_saved_format">$%1$s ahorrado</string>
+    <string name="goals_target_format">Meta: $%1$s</string>
+    <string name="goals_progress_format">%1$d%%</string>
+    <string name="goals_create_title">Nueva meta</string>
+    <string name="goals_create_button">Crear meta</string>
+    <string name="field_goal_name">Nombre de la meta</string>
+    <string name="field_goal_target">Monto objetivo</string>
+    <string name="field_goal_current">Monto ahorrado</string>
+    <string name="field_goal_account">Cuenta origen</string>
+    <string name="field_goal_start_date">Fecha de inicio</string>
+    <string name="field_goal_end_date">Fecha límite</string>
+    <string name="error_goal_name">Ingresá un nombre</string>
+    <string name="error_goal_target">Ingresá un monto objetivo válido</string>
+    <string name="error_goal_account">Seleccioná una cuenta</string>
+    <string name="error_goal_dates">La fecha límite debe ser posterior al inicio</string>
+    <string name="error_no_accounts_for_goal">Primero registrá una cuenta de ahorro</string>
+    <string name="goals_contribute_title">Aportar a la meta</string>
+    <string name="goals_contribute_button">Aportar</string>
+    <string name="goals_contribute_quick">Monto rápido</string>
+    <string name="goals_contribute_custom">Otro monto</string>
+    <string name="goals_contribute_remaining">Faltan $%1$s para la meta</string>
+    <string name="goals_contribute_current">Ahorrado: $%1$s de $%2$s</string>
+    <string name="error_goal_contribute_amount">Ingresá un monto válido</string>
+    <string name="goals_contribute_success">Aporte registrado</string>
+    <string name="home_default_user">Usuario</string>
+
+    <!-- Log overlay -->
+    <string name="log_overlay_title">¿Qué querés registrar?</string>
+    <string name="log_option_product">Producto</string>
+    <string name="log_option_movement">Movimiento</string>
+
+    <!-- Product type selection -->
+    <string name="select_product_title">Seleccionar producto</string>
+    <string name="select_product_subtitle">Agregá manualmente una cuenta o tarjeta a tu billetera.</string>
+    <string name="product_type_credit_card">Tarjeta de crédito</string>
+    <string name="product_type_debit_card">Tarjeta de débito</string>
+    <string name="product_type_savings">Cuenta de ahorro</string>
+    <string name="product_type_manual_entry">Ingresar datos manualmente</string>
+    <string name="product_type_track_balance">Registrar saldo manualmente</string>
+    <string name="action_close">Cerrar</string>
+    <string name="action_back">Volver</string>
+    <string name="action_help">Ayuda</string>
+
+    <!-- Savings form -->
+    <string name="savings_form_title">Agregar ahorro</string>
+    <string name="savings_form_heading">Configuremos\ntu ahorro</string>
+    <string name="field_account_name">Nombre de la cuenta</string>
+    <string name="field_starting_balance">Saldo inicial</string>
+    <string name="field_account_type">Tipo de cuenta</string>
+    <string name="account_type_savings">Ahorro</string>
+    <string name="account_type_checking">Corriente</string>
+
+    <!-- Credit card form -->
+    <string name="credit_card_form_title">Tarjeta de crédito</string>
+    <string name="credit_card_form_heading">Detalles de la tarjeta</string>
+    <string name="field_card_nickname">Nombre de la tarjeta</string>
+    <string name="field_credit_limit">Límite de crédito</string>
+    <string name="field_current_balance">Saldo actual</string>
+    <string name="field_closing_date">Fecha de corte</string>
+    <string name="field_payment_due">Fecha de pago</string>
+
+    <!-- Debit card form -->
+    <string name="debit_card_form_title">Tarjeta de débito</string>
+    <string name="debit_card_form_heading">Configurar tarjeta de débito</string>
+
+    <!-- Confirm -->
+    <string name="confirm_all_set">¡Listo!</string>
+    <string name="confirm_review_subtitle">Revisá los datos de tu producto</string>
+    <string name="confirm_save_product">Guardar producto</string>
+    <string name="confirm_edit_details">Editar detalles</string>
+    <string name="confirm_savings_detail">%1$s · %2$s</string>
+    <string name="confirm_card_detail">Límite %1$s · Saldo %2$s</string>
+
+    <!-- Movement form -->
+    <string name="movement_form_title">Registrar movimiento</string>
+    <string name="movement_new_expense">Nuevo gasto</string>
+    <string name="movement_amount_label">Monto</string>
+    <string name="movement_paying_with">Pagando con</string>
+    <string name="movement_add_expense">Agregar gasto</string>
+    <string name="movement_add_income">Agregar ingreso</string>
+    <string name="movement_new_income">Nuevo ingreso</string>
+    <string name="movement_received_in">Recibido en</string>
+    <string name="movement_type_expense">Gasto</string>
+    <string name="movement_type_income">Ingreso</string>
+    <string name="field_movement_name">Nombre del movimiento</string>
+    <string name="field_movement_name_hint">Ej. Supermercado</string>
+    <string name="movement_scheduled_title">Marcar como programado</string>
+    <string name="movement_scheduled_subtitle">Se repite mensualmente</string>
+    <string name="field_recurrence">Frecuencia</string>
+    <string name="field_next_date">Próxima fecha</string>
+    <string name="recurrence_weekly">Semanal</string>
+    <string name="recurrence_biweekly">Quincenal</string>
+    <string name="recurrence_monthly">Mensual</string>
+    <string name="recurrence_yearly">Anual</string>
+    <string name="error_required_scheduled_date">Seleccioná la próxima fecha</string>
+    <string name="calendar_title">Calendario</string>
+    <string name="calendar_empty_day">Sin pagos programados este día</string>
+    <string name="calendar_card_payment">Pago de tarjeta</string>
+    <string name="calendar_scheduled_movement">Pago programado</string>
+    <string name="field_amount">Monto</string>
+    <string name="field_description">Descripción</string>
+    <string name="field_category">Categoría</string>
+    <string name="field_product">Producto</string>
+    <string name="action_continue">Continuar</string>
+    <string name="action_save">Guardar</string>
+
+    <!-- Login -->
+    <string name="login_tagline">Tus finanzas, en armonía.</string>
+    <string name="login_welcome_title">Bienvenido de nuevo</string>
+    <string name="login_welcome_subtitle">Inicia sesión para continuar</string>
+    <string name="login_email_hint">Correo electrónico</string>
+    <string name="login_password_hint">Contraseña</string>
+    <string name="login_toggle_password">Mostrar u ocultar contraseña</string>
+    <string name="login_forgot_password">Olvidé mi contraseña</string>
+    <string name="login_sign_in">Iniciar sesión</string>
+    <string name="login_no_account">¿No tienes una cuenta? </string>
+    <string name="login_create_account">Crear cuenta</string>
+    <string name="login_terms">Términos</string>
+    <string name="login_privacy">Privacidad</string>
+    <string name="login_coming_soon">Próximamente</string>
+
+    <!-- Register -->
+    <string name="register_title">Crear cuenta</string>
+    <string name="register_subtitle">Completá tus datos para empezar</string>
+    <string name="register_first_name_hint">Nombres</string>
+    <string name="register_last_name_hint">Apellidos</string>
+    <string name="register_button">Registrarse</string>
+    <string name="register_has_account">¿Ya tienes cuenta? </string>
+    <string name="register_sign_in">Iniciar sesión</string>
+    <string name="register_error_first_name">Ingresá tu nombre</string>
+    <string name="register_error_last_name">Ingresá tu apellido</string>
+    <string name="register_error_email">Ingresá tu correo</string>
+    <string name="register_error_email_invalid">Ingresá un correo válido</string>
+    <string name="register_error_password">Ingresá una contraseña</string>
+    <string name="register_error_password_length">Debe tener al menos 6 caracteres</string>
+
+    <!-- Errors -->
+    <string name="error_required_name">Ingresá un nombre</string>
+    <string name="error_required_amount">Ingresá un monto válido</string>
+    <string name="error_required_category">Seleccioná una categoría</string>
+    <string name="error_required_card_fields">Completá nombre y límite</string>
+    <string name="error_required_dates">Seleccioná fechas de corte y pago</string>
+    <string name="error_no_products">Primero registrá un producto financiero</string>
+</resources>

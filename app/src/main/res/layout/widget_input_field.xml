@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/input_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginBottom="4dp"
+        android:textColor="#565656"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        tools:text="Label" />
+
+    <EditText
+        android:id="@+id/input_field"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/input_field_background"
+        android:inputType="text"
+        android:padding="16dp"
+        android:textSize="16sp"
+        android:textColor="#1A1A2E" />
+
+    <TextView
+        android:id="@+id/input_error"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="2dp"
+        android:textColor="#EF4444"
+        android:textSize="12sp"
+        android:visibility="gone"
+        tools:text="Error message"
+        tools:visibility="visible" />
+
+</LinearLayout>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="activity_horizontal_margin">16dp</dimen>
+    <dimen name="activity_vertical_margin">16dp</dimen>
+    <dimen name="home_padding_horizontal">24dp</dimen>
+    <dimen name="home_header_radius_bottom">40dp</dimen>
+    <dimen name="home_card_radius">16dp</dimen>
+    <dimen name="home_card_radius_lg">24dp</dimen>
+    <dimen name="home_reward_card_width">140dp</dimen>
+    <dimen name="home_reward_card_height">96dp</dimen>
+    <dimen name="wallet_product_card_height">112dp</dimen>
+    <dimen name="wallet_info_card_min_width">140dp</dimen>
+    <dimen name="home_scheduled_card_min_width">160dp</dimen>
+    <dimen name="home_grid_card_height">160dp</dimen>
+    <dimen name="home_bottom_nav_height">80dp</dimen>
+    <dimen name="home_fab_size">64dp</dimen>
+    <dimen name="home_avatar_size">40dp</dimen>
+    <dimen name="home_activity_icon_size">48dp</dimen>
+    <dimen name="calendar_day_cell_height">48dp</dimen>
+    <dimen name="calendar_grid_height">288dp</dimen>
+</resources>

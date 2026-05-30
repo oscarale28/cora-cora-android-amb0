@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="stitch_screen_padding_h">24dp</dimen>
+    <dimen name="stitch_screen_padding_h_sm">16dp</dimen>
+    <dimen name="stitch_card_radius">12dp</dimen>
+    <dimen name="stitch_card_radius_lg">16dp</dimen>
+    <dimen name="stitch_input_height">64dp</dimen>
+    <dimen name="stitch_icon_box_size">48dp</dimen>
+    <dimen name="stitch_gap">16dp</dimen>
+    <dimen name="stitch_bottom_btn_height">56dp</dimen>
+    <dimen name="stitch_expense_product_width">144dp</dimen>
+    <dimen name="stitch_expense_product_height">96dp</dimen>
+    <dimen name="stitch_category_icon_size">56dp</dimen>
+    <dimen name="goal_compact_width">160dp</dimen>
+    <dimen name="goal_compact_height">160dp</dimen>
+    <dimen name="goal_new_width">100dp</dimen>
+</resources>

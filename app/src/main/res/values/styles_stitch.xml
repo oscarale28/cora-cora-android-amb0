@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="StitchHeroTitle">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">32sp</item>
+        <item name="android:textColor">@color/text_main</item>
+        <item name="android:lineSpacingExtra">2dp</item>
+    </style>
+
+    <style name="StitchSubtitle">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+    <style name="StitchFieldLabel">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/text_main</item>
+        <item name="android:layout_marginStart">4dp</item>
+    </style>
+
+    <style name="StitchFieldLabel.Uppercase">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+    <style name="StitchInputEditText">
+        <item name="android:background">@drawable/bg_stitch_input</item>
+        <item name="android:minHeight">@dimen/stitch_input_height</item>
+        <item name="android:paddingHorizontal">20dp</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@color/text_main</item>
+        <item name="android:textColorHint">@color/text_sub</item>
+    </style>
+
+    <style name="StitchInputEditText.Amount">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="StitchPrimaryButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_main</item>
+        <item name="android:minHeight">@dimen/stitch_bottom_btn_height</item>
+        <item name="backgroundTint">@color/primary</item>
+        <item name="cornerRadius">@dimen/stitch_card_radius</item>
+        <item name="elevation">4dp</item>
+    </style>
+
+    <style name="StitchDarkButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:minHeight">@dimen/stitch_bottom_btn_height</item>
+        <item name="backgroundTint">@color/slate_900</item>
+        <item name="cornerRadius">28dp</item>
+    </style>
+
+    <style name="StitchChipChoice" parent="Widget.MaterialComponents.Chip.Choice">
+        <item name="chipBackgroundColor">@color/stitch_chip_bg</item>
+        <item name="android:textColor">@color/stitch_chip_text</item>
+        <item name="chipStrokeWidth">0dp</item>
+        <item name="chipCornerRadius">8dp</item>
+    </style>
+
+    <style name="StitchToolbarTitle">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_main</item>
+    </style>
+
+    <style name="StitchStepBadge">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.1</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+</resources>

@@ -1,0 +1,10 @@
+# Copiar a local.properties (no commitear)
+sdk.dir=/ruta/a/Android/Sdk
+
+# Supabase — emulador: 10.0.2.2 apunta al localhost de tu PC
+SUPABASE_URL=http://10.0.2.2:8000
+# Anon/public key del proyecto (Dashboard → Settings → API)
+SUPABASE_ANON_KEY=tu_anon_key_aqui
+
+# Dispositivo físico: IP LAN del host, ej. http://192.168.1.10:8000
+# Supabase Cloud: https://<project-ref>.supabase.co

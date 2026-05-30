@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/surface_white">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:paddingBottom="120dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/stitch_screen_padding_h">
+
+            <include layout="@layout/include_stitch_top_bar" />
+
+            <TextView
+                android:id="@+id/text_pay_card_name"
+                style="@style/HomeText.ExtraBold"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textColor="@color/text_main"
+                android:textSize="20sp" />
+
+            <TextView
+                android:id="@+id/text_pay_card_balance"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textColor="@color/text_secondary"
+                android:textSize="14sp" />
+
+            <TextView
+                style="@style/StitchFieldLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="@string/pay_card_source_account" />
+
+            <Spinner
+                android:id="@+id/spinner_pay_card_account"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_stitch_input"
+                android:minHeight="48dp"
+                android:paddingHorizontal="12dp" />
+
+            <TextView
+                style="@style/StitchFieldLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="@string/pay_card_amount" />
+
+            <EditText
+                android:id="@+id/input_pay_card_amount"
+                style="@style/StitchInputEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:hint="@string/pay_card_amount_hint"
+                android:inputType="numberDecimal"
+                android:importantForAutofill="no" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_pay_card_full"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="@string/pay_card_pay_full"
+                android:textColor="@color/primary" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_pay_card"
+        style="@style/StitchPrimaryButton"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/stitch_bottom_btn_height"
+        android:layout_gravity="bottom"
+        android:layout_marginHorizontal="@dimen/stitch_screen_padding_h"
+        android:layout_marginBottom="24dp"
+        android:text="@string/pay_card_confirm" />
+
+    <com.google.android.material.progressindicator.CircularProgressIndicator
+        android:id="@+id/pay_card_loading"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:indeterminate="true"
+        android:visibility="gone"
+        app:indicatorColor="@color/primary" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
